@@ -1,0 +1,5 @@
+{
+  "name": "claude-token-cost",
+  "owner": { "name": "moyshisegalz-max" },
+  "plugins": [{ "name": "token-cost", "source": "./" }]
+}
